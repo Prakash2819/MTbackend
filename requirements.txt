@@ -89,7 +89,6 @@ pypdf==6.9.2
 python-dotenv==1.2.2
 python-jose==3.5.0
 python-multipart==0.0.22
-pywin32==311
 PyYAML==6.0.3
 qdrant-client==1.17.1
 regex==2026.3.32
